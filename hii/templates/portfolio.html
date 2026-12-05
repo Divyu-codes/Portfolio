@@ -345,31 +345,40 @@
             transform: translateY(0);
         }
     }
+
     /* ===== TYPING EFFECT CURSOR ===== */
-.typing-cursor {
-    color: #ffd700; /* Gold color jo aapke gradient mein hai */
-    font-weight: 600;
-    border-right: 3px solid #ffd700;
-    padding-right: 5px;
-    animation: blink-cursor 0.7s infinite;
-}
+    .typing-cursor {
+        color: #ffd700;
+        /* Gold color jo aapke gradient mein hai */
+        font-weight: 600;
+        border-right: 3px solid #ffd700;
+        padding-right: 5px;
+        animation: blink-cursor 0.7s infinite;
+    }
 
-@keyframes blink-cursor {
-    0%, 100% { border-color: transparent; }
-    50% { border-color: #ffd700; }
-}
+    @keyframes blink-cursor {
 
-/* ===== ABOUT SECTION SCROLL REVEAL ANIMATION ===== */
-.reveal-text {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-}
+        0%,
+        100% {
+            border-color: transparent;
+        }
 
-.reveal-text.active {
-    opacity: 1;
-    transform: translateY(0);
-}
+        50% {
+            border-color: #ffd700;
+        }
+    }
+
+    /* ===== ABOUT SECTION SCROLL REVEAL ANIMATION ===== */
+    .reveal-text {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal-text.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
 
     /* ===== BUTTONS ===== */
     .btn {
@@ -1065,10 +1074,14 @@
             <h3>About <span>Me</span></h3>
             <div class="content">
                 <h4 class="reveal-text">Full Stack Web Developer</h4>
-                <p class="reveal-text">Hello! I'm Divya Jyoti, a recent MCA graduate passionate about building robust web applications. I enjoy creating responsive, user-friendly interfaces paired with powerful backend logic.</p>
-                <p class="reveal-text">Currently, I am focusing on mastering the React/Django stack, building RESTful APIs, implementing
+                <p class="reveal-text">Hello! I'm Divya Jyoti, a recent MCA graduate passionate about building robust
+                    web applications. I enjoy creating responsive, user-friendly interfaces paired with powerful backend
+                    logic.</p>
+                <p class="reveal-text">Currently, I am focusing on mastering the React/Django stack, building RESTful
+                    APIs, implementing
                     real-time features, and deploying scalable applications to the cloud.</p>
-                <p class="reveal-text">I love solving complex problems through clean code and continuously learning new technologies.</p>
+                <p class="reveal-text">I love solving complex problems through clean code and continuously learning new
+                    technologies.</p>
             </div>
         </div>
     </section>
@@ -1152,15 +1165,52 @@
                             <span class="cert-skill-tag">JavaScript</span>
                             <span class="cert-skill-tag">Responsive Design</span>
                         </div>
-                        <!-- Image dekhne ke liye button -->
-                        <button onclick="openCertificateModal()" class="cert-link"
-                            style="border: none; cursor: pointer; width: 100%;">
+
+                        <button
+                            onclick="window.open('https://raw.githubusercontent.com/Divyu-codes/Portfolio/main/crtf1.jpg', '_blank')"
+                            class="cert-link" style="border: none; cursor: pointer; width: 100%;">
+                            <i class="fas fa-eye"></i> View Certificate
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- 2. ThinkNext Training Certificate  -->
+                <div class="cert-card">
+                    <div class="cert-header">
+                        <div class="cert-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="cert-title-area">
+                            <h4>Professional Training in Basic of Computer(120 Hours)</h4>
+                            <p class="cert-issuer">ThinkNext Technologies</p>
+                        </div>
+                    </div>
+                    <div class="cert-content">
+                        <div class="cert-details">
+                            <div class="cert-detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Issued: 2026</span> <!-- 👈 Apna saal change karein -->
+                            </div>
+                            <div class="cert-detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Duration: 4 Months</span> <!-- 👈 Apna duration change karein -->
+                            </div>
+                            <div class="cert-detail">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Successfully Completed</span>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="window.open('https://raw.githubusercontent.com/Divyu-codes/Portfolio/main/crtf2.jpg', '_blank')"
+                            class="cert-link" style="border: none; cursor: pointer; width: 100%;">
                             <i class="fas fa-eye"></i> View Certificate
                         </button>
                     </div>
                 </div>
 
-                <!-- 2. freeCodeCamp: Front End Development Libraries -->
+                <!-- 3. freeCodeCamp: Front End Development Libraries -->
                 <div class="cert-card">
                     <div class="cert-header">
                         <div class="cert-icon">
@@ -1262,7 +1312,8 @@
                     <div class="project-img"><i class="fas fa-book"></i></div>
                     <div class="project-content">
                         <h4>Restaurant Web Application</h4>
-                        <p>A clean and responsive web application for browsing and ordering food from a restaurant. Features include menu display, cart functionality, and user authentication.</p>
+                        <p>A clean and responsive web application for browsing and ordering food from a restaurant.
+                            Features include menu display, cart functionality, and user authentication.</p>
                         <div class="tech-stack">
                             <span class="tech-tag">HTML5</span>
                             <span class="tech-tag">CSS3</span>
@@ -1270,9 +1321,11 @@
                             <span class="tech-tag">Django</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/Divyu-codes/tasty-restaurant" target="_blank"><i class="fab fa-github"></i>
+                            <a href="https://github.com/Divyu-codes/tasty-restaurant" target="_blank"><i
+                                    class="fab fa-github"></i>
                                 Code</a>
-                            <a href="https://divyajyoti12.pythonanywhere.com/" target="_blank" class="secondary"><i class="fas fa-external-link-alt"></i> Live
+                            <a href="https://divyajyoti12.pythonanywhere.com/" target="_blank" class="secondary"><i
+                                    class="fas fa-external-link-alt"></i> Live
                                 Demo</a>
                         </div>
                     </div>
