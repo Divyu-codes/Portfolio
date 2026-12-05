@@ -189,3 +189,93 @@ document.addEventListener('DOMContentLoaded', function () {
     
 
 });
+// Certificate Modal Functions
+function openCertificateModal() {
+    const modal = document.getElementById('certificateModal');
+    modal.style.display = 'block';
+    document.body.style.overflow = 'hidden'; // Background scroll band karein
+}
+
+function closeCertificateModal() {
+    const modal = document.getElementById('certificateModal');
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto'; // Background scroll chalu karein
+}
+
+// Modal ke bahar (black area) click karne par band ho jaye
+window.onclick = function(event) {
+    const modal = document.getElementById('certificateModal');
+    if (event.target === modal) {
+        closeCertificateModal();
+    }
+}
+
+// Keyboard se 'Escape' dabane par modal band ho jaye
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeCertificateModal();
+    }
+});
+
+// ==========================================
+// 1. TYPING EFFECT FOR HOME SECTION
+// ==========================================
+const textElement = document.getElementById('typing-text');
+if (textElement) {
+    const words = ["Full Stack Web Developer", "Recent MCA Graduate", "Python & React Enthusiast", "Problem Solver", "Tech Explorer", "Continuous Learner"];
+    let wordIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function typeEffect() {
+        const currentWord = words[wordIndex];
+        
+        if (isDeleting) {
+            textElement.textContent = currentWord.substring(0, charIndex - 1);
+            charIndex--;
+        } else {
+            textElement.textContent = currentWord.substring(0, charIndex + 1);
+            charIndex++;
+        }
+
+        // Typing speed (fast) aur Deleting speed (thodi slow)
+        let typeSpeed = isDeleting ? 50 : 100;
+
+        if (!isDeleting && charIndex === currentWord.length) {
+            typeSpeed = 2000; // Word pura likhne ke baad 2 second rukega
+            isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            wordIndex = (wordIndex + 1) % words.length; // Next word par jayega
+            typeSpeed = 500; // Naya word shuru karne se pehle thoda rukega
+        }
+
+        setTimeout(typeEffect, typeSpeed);
+    }
+
+    // Page load hone ke baad effect shuru karein
+    document.addEventListener('DOMContentLoaded', typeEffect);
+}
+
+
+// ==========================================
+// 2. SCROLL REVEAL ANIMATION FOR ABOUT SECTION
+// ==========================================
+function revealOnScroll() {
+    const reveals = document.querySelectorAll('.reveal-text');
+    
+    reveals.forEach(element => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+        const elementVisible = 100; // Kitna scroll hone par dikhe
+
+        if (elementTop < windowHeight - elementVisible) {
+            element.classList.add('active');
+        }
+    });
+}
+
+// Scroll event listener
+window.addEventListener('scroll', revealOnScroll);
+// Page load hone par bhi ek baar check karein
+document.addEventListener('DOMContentLoaded', revealOnScroll);
