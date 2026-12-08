@@ -1357,8 +1357,7 @@
                     </div>
                 </div>
 
-                <form class="contact-form" id="contactForm" method="POST">
-                    {% csrf_token %}
+                <form class="contact-form" action="https://formspree.io/f/xnpvnrpe" method="POST">
                     <input type="text" name="yourname" placeholder="Your Name" required>
                     <input type="email" name="youremail" placeholder="Your Email" required>
                     <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
