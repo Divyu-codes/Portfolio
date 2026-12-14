@@ -57,8 +57,4 @@ I am a continuous learner. Here are some of the certifications I have earned to 
    - [https://www.freecodecamp.org/certification/fcc-cbf096c3-b826-431c-a90f-c0798f78bb70/front-end-development-libraries-v9]
 ---
 
-## 📫 Let's Connect!
-Feel free to reach out to me for collaborations, job opportunities, or just to say hi!
 
-- **Email:** [your-email@example.com]
-- **LinkedIn:** [Your LinkedIn URL]
